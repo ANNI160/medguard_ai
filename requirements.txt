@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+opensearch-py
+sentence-transformers
+torch
+openpyxl
+pandas
+numpy
+python-multipart
+pydantic
+python-dotenv
+tqdm

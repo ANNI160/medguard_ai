@@ -1,0 +1,130 @@
+[
+    {
+        "patient_query": "Keep feeling nauseous after eating.",
+        "ground_truth_pt": "Nausea"
+    },
+    {
+        "patient_query": "Got a splitting headache since this morning.",
+        "ground_truth_pt": "Headache"
+    },
+    {
+        "patient_query": "I am completely exhausted all the time.",
+        "ground_truth_pt": "Fatigue"
+    },
+    {
+        "patient_query": "I can feel my heart fluttering in my chest.",
+        "ground_truth_pt": "Palpitations"
+    },
+    {
+        "patient_query": "I can't fall asleep at night.",
+        "ground_truth_pt": "Insomnia"
+    },
+    {
+        "patient_query": "My skin is irritated and breaking out.",
+        "ground_truth_pt": "Rash"
+    },
+    {
+        "patient_query": "Having loose, watery stools frequently.",
+        "ground_truth_pt": "Diarrhoea"
+    },
+    {
+        "patient_query": "Feeling super tired and drained.",
+        "ground_truth_pt": "Fatigue"
+    },
+    {
+        "patient_query": "My head hurts so much I can't think.",
+        "ground_truth_pt": "Headache"
+    },
+    {
+        "patient_query": "Got severe runs all day.",
+        "ground_truth_pt": "Diarrhoea"
+    },
+    {
+        "patient_query": "My skin is super itchy and red.",
+        "ground_truth_pt": "Rash"
+    },
+    {
+        "patient_query": "Having a lot of trouble sleeping.",
+        "ground_truth_pt": "Insomnia"
+    },
+    {
+        "patient_query": "Got these itchy bumps everywhere.",
+        "ground_truth_pt": "Rash"
+    },
+    {
+        "patient_query": "I feel woozy and off balance.",
+        "ground_truth_pt": "Dizziness"
+    },
+    {
+        "patient_query": "I have absolutely zero energy today.",
+        "ground_truth_pt": "Fatigue"
+    },
+    {
+        "patient_query": "Experiencing bad diarrhea.",
+        "ground_truth_pt": "Diarrhoea"
+    },
+    {
+        "patient_query": "My heart is racing really fast.",
+        "ground_truth_pt": "Palpitations"
+    },
+    {
+        "patient_query": "Tossing and turning, unable to sleep.",
+        "ground_truth_pt": "Insomnia"
+    },
+    {
+        "patient_query": "Experiencing extreme weariness.",
+        "ground_truth_pt": "Fatigue"
+    },
+    {
+        "patient_query": "Developed a patchy red rash on my chest.",
+        "ground_truth_pt": "Rash"
+    },
+    {
+        "patient_query": "I broke out in hives all over my arms.",
+        "ground_truth_pt": "Rash"
+    },
+    {
+        "patient_query": "My bowels are totally out of control.",
+        "ground_truth_pt": "Diarrhoea"
+    },
+    {
+        "patient_query": "Having irregular heartbeats.",
+        "ground_truth_pt": "Palpitations"
+    },
+    {
+        "patient_query": "Suffering from severe sleeplessness.",
+        "ground_truth_pt": "Insomnia"
+    },
+    {
+        "patient_query": "Got really dizzy and almost fell.",
+        "ground_truth_pt": "Dizziness"
+    },
+    {
+        "patient_query": "I feel very lightheaded when I stand up.",
+        "ground_truth_pt": "Dizziness"
+    },
+    {
+        "patient_query": "Experiencing rapid heart palpitations.",
+        "ground_truth_pt": "Palpitations"
+    },
+    {
+        "patient_query": "Frequent trips to the bathroom with watery bowel movements.",
+        "ground_truth_pt": "Diarrhoea"
+    },
+    {
+        "patient_query": "Experiencing sharp pain in my temples.",
+        "ground_truth_pt": "Headache"
+    },
+    {
+        "patient_query": "My head is pounding really badly.",
+        "ground_truth_pt": "Headache"
+    },
+    {
+        "patient_query": "My chest is pounding rapidly.",
+        "ground_truth_pt": "Palpitations"
+    },
+    {
+        "patient_query": "Waking up constantly during the night.",
+        "ground_truth_pt": "Insomnia"
+    }
+]

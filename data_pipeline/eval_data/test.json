@@ -1,0 +1,34 @@
+[
+    {
+        "patient_query": "I feel like I'm going to throw up.",
+        "ground_truth_pt": "Nausea"
+    },
+    {
+        "patient_query": "My stomach is extremely upset.",
+        "ground_truth_pt": "Nausea"
+    },
+    {
+        "patient_query": "I have a strong urge to vomit.",
+        "ground_truth_pt": "Nausea"
+    },
+    {
+        "patient_query": "Just feeling wiped out and sluggish.",
+        "ground_truth_pt": "Fatigue"
+    },
+    {
+        "patient_query": "The room is spinning.",
+        "ground_truth_pt": "Dizziness"
+    },
+    {
+        "patient_query": "Experiencing severe vertigo.",
+        "ground_truth_pt": "Dizziness"
+    },
+    {
+        "patient_query": "I have a severe migraine.",
+        "ground_truth_pt": "Headache"
+    },
+    {
+        "patient_query": "Feeling very sick to my stomach.",
+        "ground_truth_pt": "Nausea"
+    }
+]
